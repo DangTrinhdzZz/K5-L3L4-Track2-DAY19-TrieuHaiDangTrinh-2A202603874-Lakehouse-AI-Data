@@ -1,0 +1,17 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-8.4.2, pluggy-1.7.0 -- D:\Coding\AI20K\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Coding\AI20K\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data
+configfile: lab\config\pytest.ini
+collecting ... collected 10 items / 8 deselected / 2 selected
+
+lab/tests/autograder/test_lab.py::test_s1_iceberg_v2_to_v3_upgrade_creates_puffin_dv_and_preserves_time_travel PASSED [ 50%]
+lab/tests/autograder/test_lab.py::test_s1_v2_and_v3_time_travel_diff_matches_deleted_chunk PASSED [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\_pytest\cacheprovider.py:475
+  D:\Coding\AI20K\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data\.venv\Lib\site-packages\_pytest\cacheprovider.py:475: PytestCacheWarning: could not create cache path D:\Coding\AI20K\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data\.pytest_cache\v\cache\nodeids: [WinError 5] Access is denied: 'D:\\Coding\\AI20K\\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data\\.pytest_cache\\v\\cache'
+    config.cache.set("cache/nodeids", sorted(self.cached_nodeids))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================= 2 passed, 8 deselected, 1 warning in 0.54s ==================

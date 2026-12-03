@@ -1,0 +1,35 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-8.4.2, pluggy-1.7.0 -- D:\Coding\AI20K\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Coding\AI20K\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data
+configfile: lab\config\pytest.ini
+collecting ... collected 20 items
+
+lab/tests/test_edge_cases.py::test_explicit_rollback_creates_separate_catalog_commit PASSED [  5%]
+lab/tests/test_edge_cases.py::test_catalog_cas_rejects_stale_concurrent_writer PASSED [ 10%]
+lab/tests/test_edge_cases.py::test_mrl_embedder_unit_norm_and_valid_dim_bounds PASSED [ 15%]
+lab/tests/test_edge_cases.py::test_rejected_metadata_commit_preserves_winner PASSED [ 20%]
+lab/tests/test_edge_cases.py::test_competing_appends_cannot_overwrite_manifest_list PASSED [ 25%]
+lab/tests/test_edge_cases.py::test_position_delete_does_not_hide_later_row_with_same_key PASSED [ 30%]
+lab/tests/test_edge_cases.py::test_create_existing_table_preserves_data PASSED [ 35%]
+lab/tests/test_frozen.py::test_release_frozen_manifest_matches PASSED    [ 40%]
+lab/tests/test_frozen.py::test_changed_protected_file_is_detected[lab/tests/conftest.py] PASSED [ 45%]
+lab/tests/test_frozen.py::test_changed_protected_file_is_detected[lab/tests/autograder/test_lab.py] PASSED [ 50%]
+lab/tests/test_frozen.py::test_changed_protected_file_is_detected[lab/tools/check_frozen.py] PASSED [ 55%]
+lab/tests/test_frozen.py::test_changed_protected_file_is_detected[docs/guide/index.html] PASSED [ 60%]
+lab/tests/test_frozen.py::test_missing_protected_file_is_detected PASSED [ 65%]
+lab/tests/test_frozen.py::test_learner_code_report_and_results_remain_editable PASSED [ 70%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[missing] PASSED [ 75%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[malformed] PASSED [ 80%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[duplicate] PASSED [ 85%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[unsafe] PASSED [ 90%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[omitted] PASSED [ 95%]
+lab/tests/test_frozen.py::test_pytest_stops_before_collection_on_changed_engine PASSED [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\_pytest\cacheprovider.py:475
+  D:\Coding\AI20K\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data\.venv\Lib\site-packages\_pytest\cacheprovider.py:475: PytestCacheWarning: could not create cache path D:\Coding\AI20K\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data\.pytest_cache\v\cache\nodeids: [WinError 5] Access is denied: 'D:\\Coding\\AI20K\\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data\\.pytest_cache\\v\\cache'
+    config.cache.set("cache/nodeids", sorted(self.cached_nodeids))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 20 passed, 1 warning in 5.02s ========================

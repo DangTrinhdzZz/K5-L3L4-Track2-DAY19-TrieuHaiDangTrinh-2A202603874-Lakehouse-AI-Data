@@ -1,0 +1,23 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-8.4.2, pluggy-1.7.0 -- D:\Coding\AI20K\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Coding\AI20K\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data
+configfile: lab\config\pytest.ini
+collecting ... collected 10 items / 2 deselected / 8 selected
+
+lab/tests/autograder/test_lab.py::test_m1_run_manifest_pins_snapshot_model_prompt_and_index PASSED [ 12%]
+lab/tests/autograder/test_lab.py::test_m1_time_travel_reconstructs_v1_from_manifest_without_rollback PASSED [ 25%]
+lab/tests/autograder/test_lab.py::test_m2_direct_path_blocks_writes_and_catalog_commits_atomically PASSED [ 37%]
+lab/tests/autograder/test_lab.py::test_m3_logical_delete_hides_from_latest_but_keeps_prior_snapshot_and_file PASSED [ 50%]
+lab/tests/autograder/test_lab.py::test_m3_expire_snapshots_and_orphan_cleanup_physically_purge_recalled_file PASSED [ 62%]
+lab/tests/autograder/test_lab.py::test_m4_incremental_reembed_only_embeds_changed_content_hashes PASSED [ 75%]
+lab/tests/autograder/test_lab.py::test_m4_vector_coexistence_preserves_old_and_new_mrl_dimensions PASSED [ 87%]
+lab/tests/autograder/test_lab.py::test_m5_partition_pruning_skips_non_matching_depot_and_region_files PASSED [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\_pytest\cacheprovider.py:475
+  D:\Coding\AI20K\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data\.venv\Lib\site-packages\_pytest\cacheprovider.py:475: PytestCacheWarning: could not create cache path D:\Coding\AI20K\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data\.pytest_cache\v\cache\nodeids: [WinError 5] Access is denied: 'D:\\Coding\\AI20K\\K5-L3L4-Track2-DAY19-TrieuHaiDangTrinh-2A202603874-Lakehouse-AI-Data\\.pytest_cache\\v\\cache'
+    config.cache.set("cache/nodeids", sorted(self.cached_nodeids))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================= 8 passed, 2 deselected, 1 warning in 1.28s ==================
